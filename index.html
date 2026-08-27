@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التحليل الرقمي والتشخيص الاستراتيجي - متجر عسالون</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #0B132B;
+            color: #E2E8F0;
+        }
+
+        .gradient-header {
+            background: linear-gradient(135deg, #0A1128 0%, #1C2541 50%, #1E3A8A 100%);
+        }
+
+        .card-dark {
+            background-color: #1C2541;
+            border: 1px solid #2A385B;
+        }
+
+        .card-inner {
+            background-color: #0F172A;
+            border: 1px solid #1E293B;
+        }
+
+        .glow-blue {
+            box-shadow: 0 0 25px rgba(59, 130, 246, 0.25);
+        }
+
+        .glow-green {
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+        }
+
+        @keyframes floatGlow {
+            0%, 100% {
+                transform: translateY(0px) scale(1);
+                filter: drop-shadow(0 0 12px rgba(59, 130, 246, 0.8)) drop-shadow(0 0 25px rgba(29, 78, 216, 0.6));
+            }
+            50% {
+                transform: translateY(-10px) scale(1.03);
+                filter: drop-shadow(0 0 20px rgba(96, 165, 250, 0.95)) drop-shadow(0 0 35px rgba(37, 99, 235, 0.8));
+            }
+        }
+
+        @keyframes floatPulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.06);
+            }
+        }
+
+        .floating-logo-container {
+            position: fixed;
+            bottom: 24px;
+            left: 24px;
+            z-index: 9999;
+            animation: floatGlow 3.5s ease-in-out infinite;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 9999;
+            animation: floatPulse 2.5s ease-in-out infinite;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0A1128;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #1E3A8A;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="antialiased pb-16 custom-scrollbar">
+
+    <div class="floating-logo-container hidden sm:block">
+        <a href="https://kaafmarketing.sa/" target="_blank" rel="noopener noreferrer" title="مجموعة كاف لتطوير الأعمال">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-slate-900/90 backdrop-blur-md p-1.5 rounded-2xl border-2 border-blue-500/80 shadow-2xl flex items-center justify-center transition-transform hover:scale-105">
+                <img src="https://i.ibb.co/FbTVZG5V/1783599594349.jpg" alt="شعار كاف العائم" class="w-full h-full object-cover rounded-xl">
+            </div>
+        </a>
+    </div>
+
+    <a href="https://wa.me/966537553910" target="_blank" rel="noopener noreferrer" class="whatsapp-float group" title="تواصل معنا عبر الواتساب">
+        <div class="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-3 rounded-full shadow-2xl glow-green border border-emerald-400 transition-all duration-300">
+            <span class="text-xl">💬</span>
+            <span class="text-xs sm:text-sm">تواصل عبر الواتساب</span>
+        </div>
+    </a>
+
+    <header class="gradient-header text-white pt-10 pb-16 px-4 sm:px-8 border-b-4 border-blue-600 shadow-2xl relative overflow-hidden">
+        <div class="max-w-6xl mx-auto text-center relative z-10">
+            
+            <div class="inline-block mb-6 relative">
+                <a href="https://kaafmarketing.sa/" target="_blank" rel="noopener noreferrer" class="inline-block transition-transform hover:scale-105" title="الزيارة إلى موقع مجموعة كاف">
+                    <div class="w-28 h-28 sm:w-36 sm:h-36 mx-auto bg-slate-900/80 p-2 rounded-2xl border-2 border-blue-500/60 shadow-2xl glow-blue flex items-center justify-center">
+                        <img src="https://i.ibb.co/FbTVZG5V/1783599594349.jpg" alt="شعار مجموعة كاف لتطوير الأعمال" class="w-full h-full object-cover rounded-xl">
+                    </div>
+                </a>
+            </div>
+
+            <div class="block">
+                <div class="inline-flex items-center gap-2 bg-blue-900/60 text-blue-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-4 border border-blue-500/40 backdrop-blur-sm">
+                    <span>📌</span>
+                    <span>تقرير التشخيص الاستراتيجي الشامل والتحليل الرقمي</span>
+                </div>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-3 text-white">التحليل الرقمي والتشخيص الاستراتيجي</h1>
+            <p class="text-xl sm:text-2xl text-blue-300 font-bold mb-4">متجر عسالون</p>
+
+            <div class="inline-block bg-slate-900/80 backdrop-blur-md px-6 py-2.5 rounded-xl border border-blue-500/30 text-center">
+                <p class="text-xs text-slate-400">إعداد وتطوير</p>
+                <a href="https://kaafmarketing.sa/" target="_blank" rel="noopener noreferrer" class="hover:underline">
+                    <p class="text-base sm:text-lg font-bold text-blue-400">مجموعة كاف لتطوير الأعمال</p>
+                </a>
+                <p class="text-xs text-slate-400">Business Development | Digital Growth | Strategic Solutions</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-8 -mt-6 space-y-8 relative z-20">
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-4">
+                <h2 class="text-2xl font-bold text-white">أولًا: الملخص التنفيذي</h2>
+            </div>
+            <div class="space-y-4 text-slate-300 leading-relaxed text-sm sm:text-base">
+                <p>
+                    استنادًا إلى المراجعة الشاملة للحضور الرقمي لمتجر عسالون، وتحليل الموقع الإلكتروني، والأداء الفني، والظهور في محركات البحث، والمحتوى الرقمي، والحضور عبر منصات التواصل الاجتماعي، تظهر لدى العلامة التجارية مجموعة قوية من الأصول التي يمكن البناء عليها لتحقيق نمو رقمي ملموس.
+                </p>
+                <p>
+                    تمتلك عسالون مقومات تنافسية مهمة، من أبرزها قوة الهوية التجارية، وتنوع المنتجات، ووضوح القيمة المقدمة، وعناصر الثقة المرتبطة بمصدر المنتجات والفحوصات والجودة، إلى جانب قاعدة جيدة من العملاء والمحتوى الرقمي المتراكم.
+                </p>
+                <p>
+                    وفي المقابل، تكشف البيانات الحالية عن وجود فجوة بين قوة العلامة التجارية وإمكاناتها وبين مستوى الاستفادة الفعلية من القنوات الرقمية، خاصة فيما يتعلق بتحويل الزيارات إلى فرص شراء، وزيادة الظهور على الكلمات التجارية والتحويلية، وتحسين الأداء الفني وتجربة المستخدم، ورفع كفاءة المحتوى والحضور الاجتماعي.
+                </p>
+                <p>
+                    وعليه، فإن فرصة النمو لا تتمثل فقط في زيادة عدد الزيارات، وإنما في بناء منظومة رقمية متكاملة تعمل على:
+                </p>
+                <div class="bg-blue-950/80 border border-blue-600/50 rounded-xl p-4 text-center font-bold text-blue-200 text-sm sm:text-base shadow-inner">
+                    زيادة الظهور ← جذب الجمهور الأكثر ملاءمة ← رفع الثقة ← تحسين تجربة الشراء ← زيادة معدل التحويل ← تعزيز تكرار الشراء وقيمة العميل.
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">ثانيًا: أبرز نقاط القوة الحالية</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="card-inner p-5 rounded-xl border-t-2 border-blue-500">
+                    <h3 class="font-bold text-blue-400 text-lg mb-2">1. قوة الهوية والقيمة التجارية</h3>
+                    <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                        تمتلك عسالون هوية واضحة في سوق العسل، مع قدرة جيدة على بناء الثقة حول جودة المنتج ومصدره، وهي ميزة مهمة في سوق تعتمد قرارات الشراء فيه بدرجة كبيرة على المصداقية والأصالة.
+                    </p>
+                </div>
+
+                <div class="card-inner p-5 rounded-xl border-t-2 border-blue-500">
+                    <h3 class="font-bold text-blue-400 text-lg mb-2">2. عناصر ثقة قوية</h3>
+                    <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-3">
+                        يظهر لدى العلامة التجارية عدد من عناصر الثقة التي يمكن توظيفها بصورة أكبر داخل المنظومة الرقمية، ومن أبرزها:
+                    </p>
+                    <ul class="grid grid-cols-2 gap-2 text-xs text-slate-300 font-medium">
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• الفحوصات والجودة.</li>
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• إبراز مصادر المنتجات.</li>
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• الضمان وسياسات الاسترجاع.</li>
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• تقييمات وتجارب العملاء.</li>
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• الجوائز والشهادات.</li>
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• الحضور في قنوات بيع وصيدليات معروفة.</li>
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• قصة العلامة التجارية.</li>
+                        <li class="bg-slate-800/80 p-2 rounded border border-slate-700">• قاعدة عملاء جيدة.</li>
+                    </ul>
+                    <p class="text-xs text-blue-300 mt-3 font-semibold">
+                        وتُعد هذه العناصر من أهم الأصول التي يمكن تحويلها إلى أدوات مباشرة لرفع معدل التحويل.
+                    </p>
+                </div>
+
+                <div class="card-inner p-5 rounded-xl border-t-2 border-blue-500">
+                    <h3 class="font-bold text-blue-400 text-lg mb-2">3. تنوع المنتجات</h3>
+                    <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                        تنوع المنتجات يتيح للعلامة التجارية استهداف عدد أكبر من شرائح العملاء والاحتياجات ونوايا البحث، كما يسمح ببناء منظومة متكاملة من صفحات المنتجات والفئات والمحتوى المرتبط بها.
+                    </p>
+                </div>
+
+                <div class="card-inner p-5 rounded-xl border-t-2 border-blue-500">
+                    <h3 class="font-bold text-blue-400 text-lg mb-2">4. وجود قاعدة محتوى SEO</h3>
+                    <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                        يمتلك الموقع قاعدة محتوى جيدة مكنت العلامة التجارية من الظهور على عدد من الاستعلامات المعلوماتية، وهو أصل يمكن تطويره بدلًا من البدء من الصفر.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">ثالثًا: تشخيص الأداء في محركات البحث SEO</h2>
+            </div>
+            <div class="space-y-4">
+                <h3 class="text-lg font-bold text-blue-400">1. الوضع الحالي</h3>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    وفقًا لبيانات أدوات التحليل المتاحة، يظهر الموقع بوجود:
+                </p>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-center">
+                    <div class="card-inner p-4 rounded-xl border border-blue-500/30">
+                        <p class="text-2xl font-black text-blue-400">322</p>
+                        <p class="text-xs text-slate-400 mt-1">كلمة مفتاحية عضوية في السوق السعودي</p>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border border-blue-500/30">
+                        <p class="text-2xl font-black text-blue-400">285</p>
+                        <p class="text-xs text-slate-400 mt-1">زيارات عضوية تقديرية</p>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border border-blue-500/30">
+                        <p class="text-2xl font-black text-blue-400">354</p>
+                        <p class="text-xs text-slate-400 mt-1">نطاقًا مرجعيًا</p>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border border-blue-500/30">
+                        <p class="text-2xl font-black text-blue-400">4.4K</p>
+                        <p class="text-xs text-slate-400 mt-1">رابطًا خلفيًا</p>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border border-blue-500/30 col-span-2 sm:col-span-1">
+                        <p class="text-2xl font-black text-blue-400">12</p>
+                        <p class="text-xs text-slate-400 mt-1">Authority Score</p>
+                    </div>
+                </div>
+
+                <p class="text-slate-300 text-sm leading-relaxed mt-3">
+                    وتشير هذه البيانات إلى أن الموقع يمتلك أساسًا جيدًا يمكن البناء عليه، إلا أن حجم الظهور العضوي الحالي لا يزال أقل من الإمكانات المتوقعة لعلامة تجارية تمتلك هذا الكم من المنتجات والمحتوى وعناصر الثقة.
+                </p>
+
+                <div class="mt-6 border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                    <div class="bg-slate-800/90 px-4 py-2.5 border-b border-slate-700 flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
+                            <span class="text-xs text-slate-300 font-semibold mr-2">إثبات التحليل - Semrush Domain Overview & Keywords</span>
+                        </div>
+                        <a href="https://i.ibb.co/YF33Sd8G/2f235e69-413f-4dfd-b64f-42330fcadf3d.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300 font-semibold flex items-center gap-1">
+                            <span>عرض الصورة كاملة</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+                    <div class="p-2 sm:p-4 bg-slate-950/60">
+                        <a href="https://i.ibb.co/YF33Sd8G/2f235e69-413f-4dfd-b64f-42330fcadf3d.png" target="_blank" rel="noopener noreferrer">
+                            <img src="https://i.ibb.co/YF33Sd8G/2f235e69-413f-4dfd-b64f-42330fcadf3d.png" alt="إثبات تحليل Semrush" class="w-full h-auto rounded-lg border border-slate-800 object-contain hover:opacity-95 transition-opacity">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">رابعًا: الفجوة الرئيسية في استراتيجية SEO</h2>
+            </div>
+            <div class="space-y-4 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <p class="font-semibold text-white">
+                    أحد أهم الاستنتاجات التي ظهرت من تحليل الكلمات المفتاحية هو أن:
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 my-4">
+                    <div class="card-inner p-4 rounded-xl border-r-4 border-blue-500">
+                        <span class="text-2xl font-black text-blue-400 block mb-1">92.4%</span>
+                        <span class="text-xs text-slate-300">من الكلمات المفتاحية ذات نية معلوماتية.</span>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-r-4 border-cyan-500">
+                        <span class="text-2xl font-black text-cyan-400 block mb-1">3.4%</span>
+                        <span class="text-xs text-slate-300">كلمات ذات نية تجارية.</span>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-r-4 border-emerald-500">
+                        <span class="text-2xl font-black text-emerald-400 block mb-1">1.8%</span>
+                        <span class="text-xs text-slate-300">كلمات ذات نية شرائية/تحويلية.</span>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-r-4 border-indigo-500">
+                        <span class="text-2xl font-black text-indigo-400 block mb-1">2.4%</span>
+                        <span class="text-xs text-slate-300">كلمات تنقلية مرتبطة بالعلامة.</span>
+                    </div>
+                </div>
+
+                <p>
+                    وهذا يعني أن الموقع ينجح حاليًا بدرجة أكبر في استقطاب الباحثين عن المعلومات، بينما توجد فرصة كبيرة لزيادة الظهور أمام المستخدمين الذين لديهم نية أعلى للمقارنة والشراء.
+                </p>
+
+                <div class="bg-slate-900 p-4 rounded-xl border border-slate-700">
+                    <h3 class="font-bold text-blue-400 text-base mb-1">التحدي:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300">
+                        الهدف ليس زيادة عدد الكلمات المفتاحية فقط، وإنما رفع نسبة الكلمات التي يمكن أن تؤثر بصورة مباشرة أو غير مباشرة على الإيرادات.
+                    </p>
+                </div>
+
+                <div class="bg-blue-950/70 p-4 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-2">التوجه المقترح:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-2">
+                        إعادة بناء استراتيجية SEO حول أربع طبقات:
+                    </p>
+                    <p class="text-xs sm:text-sm font-bold text-blue-200 text-center bg-blue-900/50 p-2 rounded border border-blue-500/30">
+                        الكلمات العامة ← كلمات الفئات ← الكلمات التجارية ← الكلمات الشرائية والتحويلية
+                    </p>
+                    <p class="text-xs text-center text-blue-400 mt-2 font-semibold">
+                        بما يتيح الانتقال من: Traffic Generation إلى: Revenue Generation
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                    <div class="border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                        <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                            <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - Semrush Intent Distribution</span>
+                            <a href="https://i.ibb.co/cKr7QcyW/8b2328bf-0458-4fd3-b0fa-07983d63733c.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                        </div>
+                        <div class="p-2 bg-slate-950/60">
+                            <a href="https://i.ibb.co/cKr7QcyW/8b2328bf-0458-4fd3-b0fa-07983d63733c.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/cKr7QcyW/8b2328bf-0458-4fd3-b0fa-07983d63733c.png" alt="Semrush Intent Distribution" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                        <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                            <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - Semrush Organic Keywords</span>
+                            <a href="https://i.ibb.co/gFRysD3d/a1018b73-dd0e-42fa-bc8d-7e3dbba33200.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                        </div>
+                        <div class="p-2 bg-slate-950/60">
+                            <a href="https://i.ibb.co/gFRysD3d/a1018b73-dd0e-42fa-bc8d-7e3dbba33200.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/gFRysD3d/a1018b73-dd0e-42fa-bc8d-7e3dbba33200.png" alt="Semrush Organic Keywords" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">خامسًا: فرص SEO الحالية</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    أظهرت البيانات وجود عدد من الكلمات التي تحتل فيها عسالون مراكز متقدمة بالفعل، إلى جانب كلمات ذات حجم بحث مرتفع يمكن تطوير ترتيبها.
+                </p>
+                <p class="font-semibold text-blue-400">ومن أبرز الفرص:</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">• كلمة "عسل" بحجم بحث تقديري مرتفع، مع وجود الموقع في نتائج متقدمة نسبياً.</div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">• كلمات مرتبطة بـ عسل المتزوجين والخلطات.</div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">• كلمات مرتبطة بـ عسل المكسرات.</div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">• كلمات مرتبطة بـ أفضل أنواع العسل.</div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">• كلمات مرتبطة بـ جودة العسل والمختبر.</div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">• كلمات مرتبطة بأنواع العسل المختلفة.</div>
+                </div>
+
+                <p class="text-xs text-slate-400">
+                    وهذا يشير إلى وجود Low-Hanging Fruits يمكن استغلالها من خلال تحسين الصفحات الحالية، وربطها بالصفحات التجارية والمنتجات ذات الصلة.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                    <div class="border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                        <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                            <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - Semrush Top Keywords Positions</span>
+                            <a href="https://i.ibb.co/398prb9Q/d8fc387d-1108-4ab7-89c4-7d7bc020b989.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                        </div>
+                        <div class="p-2 bg-slate-950/60">
+                            <a href="https://i.ibb.co/398prb9Q/d8fc387d-1108-4ab7-89c4-7d7bc020b989.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/398prb9Q/d8fc387d-1108-4ab7-89c4-7d7bc020b989.png" alt="Semrush Keywords Positions" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                        <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                            <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - Semrush Competitive Positioning Map</span>
+                            <a href="https://i.ibb.co/svZVNDZd/f606bfac-192c-479b-8a9f-2193d4f9f545.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                        </div>
+                        <div class="p-2 bg-slate-950/60">
+                            <a href="https://i.ibb.co/svZVNDZd/f606bfac-192c-479b-8a9f-2193d4f9f545.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/svZVNDZd/f606bfac-192c-479b-8a9f-2193d4f9f545.png" alt="Semrush Competitive Positioning" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">سادسًا: التحليل الفني للموقع</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    أظهر الزحف الفني للموقع وجود مجموعة من فرص التحسين التي ينبغي التعامل معها ضمن مرحلة تأسيسية قبل التوسع في النمو.
+                </p>
+
+                <div class="card-inner p-5 rounded-xl border border-slate-700">
+                    <h3 class="font-bold text-blue-400 text-base mb-3">أبرز الملاحظات:</h3>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود عدد من التحويلات 301 و302.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود صفحات يتم الوصول إليها عبر Redirects بدلًا من الوصول المباشر للصفحة النهائية.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود صفحات Canonicalized وغير قابلة للفهرسة.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود صفحات بحالة 404.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود صفحات بحالة 410.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود فرص لتحسين بنية عناوين H1.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود تكرار في عدد من عناوين H2.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> وجود بعض مشكلات ترتيب وتسلسل العناوين داخل الصفحات.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> الحاجة إلى مراجعة شاملة لبنية الروابط الداخلية.</li>
+                        <li class="flex items-center gap-2"><span>⚠️</span> الحاجة إلى التأكد من أن الصفحات التجارية المهمة قابلة للفهرسة بالشكل الصحيح.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-2">التوصية:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-2">
+                        تنفيذ Technical SEO Audit & Cleanup شامل يهدف إلى:
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-slate-200 text-center">
+                        <div class="bg-blue-900/40 p-2 rounded">• تحسين الفهرسة والزحف</div>
+                        <div class="bg-blue-900/40 p-2 rounded">• تقليل التحويلات</div>
+                        <div class="bg-blue-900/40 p-2 rounded">• تنظيف الروابط الداخلية</div>
+                        <div class="bg-blue-900/40 p-2 rounded">• مراجعة Canonicals</div>
+                        <div class="bg-blue-900/40 p-2 rounded">• معالجة الصفحات المفقودة</div>
+                        <div class="bg-blue-900/40 p-2 rounded">• تحسين هيكلة العناوين</div>
+                        <div class="bg-blue-900/40 p-2 rounded">• تحسين البنية الداخلية</div>
+                        <div class="bg-blue-900/40 p-2 rounded">• فهم علاقات الفئات</div>
+                    </div>
+                </div>
+
+                <div class="mt-6 border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                    <div class="bg-slate-800/90 px-4 py-2.5 border-b border-slate-700 flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
+                            <span class="text-xs text-slate-300 font-semibold mr-2">إثبات الفحص الفني - Screaming Frog SEO Spider Audit Reports</span>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-950/60 space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="border border-slate-800 rounded-lg p-2 bg-slate-900/50">
+                                <span class="text-xs text-slate-400 block mb-2 font-medium">1. Screaming Frog Overview & Crawl Summary</span>
+                                <a href="https://i.ibb.co/LdMKxVXj/4dd6c0c8-4b35-486b-9b41-9cf8ed2f74e1.png" target="_blank" rel="noopener noreferrer">
+                                    <img src="https://i.ibb.co/LdMKxVXj/4dd6c0c8-4b35-486b-9b41-9cf8ed2f74e1.png" alt="Screaming Frog Overview" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                                </a>
+                            </div>
+
+                            <div class="border border-slate-800 rounded-lg p-2 bg-slate-900/50">
+                                <span class="text-xs text-slate-400 block mb-2 font-medium">2. Screaming Frog Status Codes (301, 302, 404, 410)</span>
+                                <a href="https://i.ibb.co/Fb7g8GMN/5df9c64c-23b9-470c-979d-571e582b5bf6.png" target="_blank" rel="noopener noreferrer">
+                                    <img src="https://i.ibb.co/Fb7g8GMN/5df9c64c-23b9-470c-979d-571e582b5bf6.png" alt="Screaming Frog Status Codes" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                                </a>
+                            </div>
+
+                            <div class="border border-slate-800 rounded-lg p-2 bg-slate-900/50">
+                                <span class="text-xs text-slate-400 block mb-2 font-medium">3. Screaming Frog Canonicals & Indexability</span>
+                                <a href="https://i.ibb.co/nMWn6ZB8/17ecf79d-db5c-4d3d-9565-442009bd8716.png" target="_blank" rel="noopener noreferrer">
+                                    <img src="https://i.ibb.co/nMWn6ZB8/17ecf79d-db5c-4d3d-9565-442009bd8716.png" alt="Screaming Frog Canonicals" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                                </a>
+                            </div>
+
+                            <div class="border border-slate-800 rounded-lg p-2 bg-slate-900/50">
+                                <span class="text-xs text-slate-400 block mb-2 font-medium">4. Screaming Frog H1 & Headings Hierarchy</span>
+                                <a href="https://i.ibb.co/W4b9SpWm/951975e8-ccc6-4b57-ba3b-390779d6f22c.png" target="_blank" rel="noopener noreferrer">
+                                    <img src="https://i.ibb.co/W4b9SpWm/951975e8-ccc6-4b57-ba3b-390779d6f22c.png" alt="Screaming Frog Headings" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="border border-slate-800 rounded-lg p-2 bg-slate-900/50">
+                            <span class="text-xs text-slate-400 block mb-2 font-medium">5. Screaming Frog Redirect Chains & Internal Links Audit</span>
+                            <a href="https://i.ibb.co/tMTfWCDM/984355d8-6c1d-4eb3-aef8-c6bc81b6fae0.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/tMTfWCDM/984355d8-6c1d-4eb3-aef8-c6bc81b6fae0.png" alt="Screaming Frog Redirects and Links" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">سابعًا: أداء الموقع وتجربة المستخدم</h2>
+            </div>
+            <div class="space-y-6 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    أظهرت اختبارات الأداء فروقًا واضحة بين أداء الموقع على الجوال وسطح المكتب.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="card-inner p-5 rounded-xl border-t-4 border-red-500">
+                        <h3 class="font-bold text-red-400 text-base mb-3 flex items-center justify-between">
+                            <span>📱 الجوال (Mobile)</span>
+                        </h3>
+                        <ul class="space-y-2 text-xs text-slate-300">
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Performance:</span><strong class="text-red-400">57</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>First Contentful Paint:</span><strong>2.3 ثانية</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Largest Contentful Paint:</span><strong class="text-red-400">6.8 ثانية</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Total Blocking Time:</span><strong>330ms</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Cumulative Layout Shift:</span><strong>0.053</strong></li>
+                            <li class="flex justify-between pb-1"><span>Speed Index:</span><strong class="text-red-400">13.5 ثانية</strong></li>
+                        </ul>
+                        <p class="text-xs text-slate-400 mt-3">
+                            ويُعد LCP البالغ 6.8 ثانية وارتفاع Speed Index من أبرز نقاط التحسين، خصوصًا أن نسبة كبيرة من مستخدمي التجارة الإلكترونية تعتمد على الجوال.
+                        </p>
+                    </div>
+
+                    <div class="card-inner p-5 rounded-xl border-t-4 border-amber-500">
+                        <h3 class="font-bold text-amber-400 text-base mb-3 flex items-center justify-between">
+                            <span>💻 سطح المكتب (Desktop)</span>
+                        </h3>
+                        <ul class="space-y-2 text-xs text-slate-300">
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Performance:</span><strong class="text-amber-400">52</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>First Contentful Paint:</span><strong>0.9 ثانية</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Largest Contentful Paint:</span><strong>1.7 ثانية</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Total Blocking Time:</span><strong class="text-red-400">2,400ms</strong></li>
+                            <li class="flex justify-between border-b border-slate-800 pb-1"><span>Cumulative Layout Shift:</span><strong>0.034</strong></li>
+                            <li class="flex justify-between pb-1"><span>Speed Index:</span><strong>6.4 ثانية</strong></li>
+                        </ul>
+                        <p class="text-xs text-slate-400 mt-3">
+                            وتظهر هنا مشكلة مختلفة تتمثل بصورة أساسية في ارتفاع Total Blocking Time، وهو ما يشير إلى الحاجة لمراجعة JavaScript والبرمجيات النصية والخدمات الخارجية التي يتم تحميلها داخل الموقع.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-2">التوصية:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-3">
+                        تنفيذ برنامج Website Performance Optimization يتضمن:
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• تحسين صور العناصر الرئيسية.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• تحسين تحميل الصور.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• ضغط وتحسين ملفات CSS وJavaScript.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• تأجيل الأكواد غير الضرورية.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• مراجعة الأكواد والخدمات الخارجية.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• تقليل JavaScript غير الضروري.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• تحسين تحميل العناصر الحرجة.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• تحسين تجربة الجوال.</div>
+                        <div class="bg-slate-900/80 p-2 rounded border border-slate-800">• مراقبة Core Web Vitals بصورة دورية.</div>
+                    </div>
+                </div>
+
+                <div class="mt-6 border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                    <div class="bg-slate-800/90 px-4 py-2.5 border-b border-slate-700 flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
+                            <span class="text-xs text-slate-300 font-semibold mr-2">إثبات فحص الأداء - Google PageSpeed Insights Audit Reports</span>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-950/60 grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-slate-800 rounded-lg p-2 bg-slate-900/50">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs text-slate-300 font-semibold">1. PageSpeed Insights - Mobile Report</span>
+                                <a href="https://i.ibb.co/5xBgvPgZ/2fefac25-c7b9-4974-bdbc-d92983efca00.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                            </div>
+                            <a href="https://i.ibb.co/5xBgvPgZ/2fefac25-c7b9-4974-bdbc-d92983efca00.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/5xBgvPgZ/2fefac25-c7b9-4974-bdbc-d92983efca00.png" alt="PageSpeed Mobile Report" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+
+                        <div class="border border-slate-800 rounded-lg p-2 bg-slate-900/50">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs text-slate-300 font-semibold">2. PageSpeed Insights - Desktop Report</span>
+                                <a href="https://i.ibb.co/vvBkb79c/cbe8e101-1ddd-4dcf-a7d5-e8c1660e00cf.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                            </div>
+                            <a href="https://i.ibb.co/vvBkb79c/cbe8e101-1ddd-4dcf-a7d5-e8c1660e00cf.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/vvBkb79c/cbe8e101-1ddd-4dcf-a7d5-e8c1660e00cf.png" alt="PageSpeed Desktop Report" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">ثامنًا: تحليل المحتوى</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    يمتلك الموقع حجمًا جيدًا من المحتوى، وهو ما ساعده على تحقيق ظهور عضوي في عدد كبير من الكلمات.
+                </p>
+                <p>
+                    إلا أن تحليل المحتوى يشير إلى وجود فرصة لإعادة هيكلة المحتوى ليصبح أكثر ارتباطًا بالمنتجات والفئات والاحتياجات التجارية.
+                </p>
+
+                <div class="card-inner p-4 rounded-xl border border-slate-700">
+                    <h3 class="font-bold text-blue-400 mb-1">التحدي الحالي:</h3>
+                    <p class="text-xs sm:text-sm">
+                        وجود نسبة مرتفعة جدًا من الكلمات المعلوماتية يعني أن جزءًا كبيرًا من المحتوى يعمل على جذب الزيارات، دون وجود ربط كافٍ بين هذه الزيارات وبين رحلة الشراء.
+                    </p>
+                </div>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-2">التوجه المقترح:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-3">
+                        تحويل المحتوى من:
+                        <span class="text-red-400 font-bold block sm:inline mt-1 sm:mt-0">مقال ← قراءة ← مغادرة الموقع</span>
+                        إلى:
+                        <span class="text-emerald-400 font-bold block sm:inline mt-1 sm:mt-0">مقال ← توعية ← بناء ثقة ← منتج مناسب ← شراء</span>
+                    </p>
+                    <p class="text-xs font-semibold text-slate-200 mb-2">وذلك من خلال:</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• ربط المقالات بالفئات المناسبة.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• ربط المحتوى بالمنتجات ذات الصلة.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• إضافة Call To Action واضح.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• إنشاء صفحات متخصصة للكلمات التجارية.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• بناء Topic Clusters.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• تطوير المحتوى الحالي بدل الاعتماد فقط على إنتاج محتوى جديد.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">تاسعًا: مراجعة جودة المحتوى</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    هناك مجموعة من المقالات التي تتناول موضوعات صحية وحساسة، مثل الفوائد الصحية للعسل، والجهاز الهضمي، والسكري، والخصوبة وغيرها.
+                </p>
+                <p>
+                    هذه الموضوعات تحتاج إلى عناية تحريرية أكبر، خصوصًا فيما يتعلق بصياغة الادعاءات الصحية، والاستناد إلى مصادر موثوقة، وإظهار الخبرة والمصداقية بصورة واضحة.
+                </p>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-2">التوصية:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-3">
+                        تنفيذ Content Quality Audit وتصنيف المحتوى إلى:
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• محتوى يتم الحفاظ عليه وتطويره.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• محتوى يحتاج إلى إعادة كتابة.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• محتوى يحتاج إلى دمج مع صفحات أخرى.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• محتوى منخفض القيمة تتم مراجعته للحذف أو عدم الفهرسة عند الحاجة.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800 col-span-1 sm:col-span-2 lg:col-span-2">• محتوى صحي يحتاج إلى مراجعة تحريرية متخصصة.</div>
+                    </div>
+                    <p class="text-xs text-blue-300 font-semibold mt-3">
+                        والهدف هو رفع جودة المحتوى وتعزيز الثقة بدل زيادة عدد المقالات بصورة عشوائية.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">عاشرًا: اتساق الرسائل التجارية</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    أثناء المراجعة ظهرت بعض الاختلافات في الرسائل المتعلقة بالضمان وسياسة الاسترجاع داخل أجزاء مختلفة من الموقع والمحتوى.
+                </p>
+                <p>
+                    وجود أكثر من صياغة للضمان أو مدة الاسترجاع قد يؤدي إلى إرباك العميل ويؤثر على مستوى الثقة قبل اتخاذ قرار الشراء.
+                </p>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-2">التوصية:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-3">
+                        إنشاء Brand Messaging Framework موحد يحدد بشكل واضح:
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-center mb-3">
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">مدة الضمان</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">شروط الاسترجاع</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">آلية الاسترداد</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">رسائل الأصالة</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">مصادر المنتجات</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">الشهادات والفحوصات</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800 col-span-2">الأرقام والحقائق المستخدمة</div>
+                    </div>
+                    <p class="text-xs text-slate-300">
+                        ثم تطبيق هذه الرسائل بشكل موحد على الموقع والمحتوى والإعلانات ومنصات التواصل.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">الحادي عشر: تجربة صفحات المنتجات</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    تمتلك صفحات المنتجات أساسًا جيدًا من حيث عرض:
+                </p>
+                <div class="flex flex-wrap gap-2 text-xs">
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">المنتج</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">السعر</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">الخصم</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">الصور</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">الفيديو</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">التقييمات</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">التوفر</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">معلومات المنتج</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded border border-slate-700">عناصر الضمان</span>
+                </div>
+                <p>
+                    لكن توجد فرصة كبيرة لتحويل صفحة المنتج إلى Sales Page أكثر قوة.
+                </p>
+
+                <div class="card-inner p-5 rounded-xl border border-blue-500/40">
+                    <h3 class="font-bold text-blue-400 text-base mb-3">الهيكل المقترح:</h3>
+                    <div class="flex flex-col items-center gap-1.5 text-xs text-center font-medium max-w-md mx-auto">
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">المعلومات الأساسية</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">القيمة المميزة للمنتج</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">لماذا تختار هذا المنتج؟</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">المصدر والجودة</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">الفحوصات والشهادات</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">آراء العملاء</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">الأسئلة الشائعة</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-slate-800 p-2 rounded border border-slate-700">المنتجات المرتبطة</div>
+                        <span class="text-blue-500">↓</span>
+                        <div class="w-full bg-blue-600 text-white font-bold p-2.5 rounded shadow-lg">دعوة واضحة للشراء</div>
+                    </div>
+                </div>
+
+                <p class="text-xs text-center text-blue-300 font-semibold">
+                    الهدف هو تقليل التردد ورفع مستوى الثقة وتحسين معدل التحويل.
+                </p>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">الثاني عشر: تحليل الحضور على Instagram</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p class="font-semibold text-white">توضح بيانات التحليل:</p>
+
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">
+                        <p class="text-lg font-black text-blue-400">12,465</p>
+                        <p class="text-xs text-slate-400">متابعًا</p>
+                    </div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">
+                        <p class="text-lg font-black text-blue-400">882</p>
+                        <p class="text-xs text-slate-400">منشورًا/مادة إعلامية</p>
+                    </div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">
+                        <p class="text-lg font-black text-red-400">0.11%</p>
+                        <p class="text-xs text-slate-400">معدل تفاعل تقديري</p>
+                    </div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">
+                        <p class="text-lg font-black text-blue-400">12.5</p>
+                        <p class="text-xs text-slate-400">متوسط الإعجابات</p>
+                    </div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700 col-span-2 sm:col-span-1">
+                        <p class="text-lg font-black text-blue-400">1.13</p>
+                        <p class="text-xs text-slate-400">متوسط التعليقات</p>
+                    </div>
+                </div>
+
+                <p>
+                    وجود قاعدة متابعين جيدة يمثل أصلًا مهمًا، إلا أن معدل التفاعل الظاهر منخفض مقارنة بحجم الجمهور.
+                </p>
+
+                <div class="card-inner p-4 rounded-xl border border-slate-700">
+                    <h3 class="font-bold text-blue-400 mb-1">الاستنتاج:</h3>
+                    <p class="text-xs sm:text-sm">
+                        التحدي ليس بناء جمهور من الصفر، وإنما:
+                        <br>
+                        <strong class="text-white">إعادة تنشيط الجمهور الحالي وتحويله من جمهور متابع إلى جمهور متفاعل ثم إلى عملاء.</strong>
+                    </p>
+                </div>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-2">التوجه المقترح:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-3">إعادة بناء المحتوى حول:</p>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• قصة العلامة التجارية.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• المناحل.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• مصادر العسل.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• الفحوصات والمختبرات.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• الفرق بين أنواع العسل.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• كيفية اختيار العسل الأصلي.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• تجارب العملاء.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800">• المحتوى UGC.</div>
+                        <div class="bg-slate-900 p-2 rounded border border-slate-800 col-span-2 sm:col-span-1">• فيديوهات قصيرة تعليمية.</div>
+                    </div>
+                    <p class="text-xs text-blue-300 mt-3 font-semibold">• عروض ومنتجات بصورة غير مباشرة ومتكاملة مع المحتوى.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                    <div class="border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                        <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                            <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - Social Blade Instagram Stats</span>
+                            <a href="https://i.ibb.co/1GPVH4m1/389cfa63-25e9-4414-a658-ab8f974c1d22.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                        </div>
+                        <div class="p-2 bg-slate-950/60">
+                            <a href="https://i.ibb.co/1GPVH4m1/389cfa63-25e9-4414-a658-ab8f974c1d22.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/1GPVH4m1/389cfa63-25e9-4414-a658-ab8f974c1d22.png" alt="Social Blade Instagram Stats" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                        <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                            <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - Social Blade Instagram Engagement</span>
+                            <a href="https://i.ibb.co/kVjMHwqZ/f7f39062-ca84-45f2-8498-4c5fa5339ece.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                        </div>
+                        <div class="p-2 bg-slate-950/60">
+                            <a href="https://i.ibb.co/kVjMHwqZ/f7f39062-ca84-45f2-8498-4c5fa5339ece.png" target="_blank" rel="noopener noreferrer">
+                                <img src="https://i.ibb.co/kVjMHwqZ/f7f39062-ca84-45f2-8498-4c5fa5339ece.png" alt="Social Blade Instagram Engagement" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">الثالث عشر: تحليل TikTok</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p class="font-semibold text-white">توضح البيانات وجود:</p>
+
+                <div class="grid grid-cols-3 gap-3 text-center max-w-xl mx-auto">
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">
+                        <p class="text-lg font-black text-blue-400">2.83K</p>
+                        <p class="text-xs text-slate-400">متابع</p>
+                    </div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">
+                        <p class="text-lg font-black text-blue-400">17.3K</p>
+                        <p class="text-xs text-slate-400">إعجاب</p>
+                    </div>
+                    <div class="card-inner p-3 rounded-lg border border-slate-700">
+                        <p class="text-lg font-black text-blue-400">144</p>
+                        <p class="text-xs text-slate-400">فيديو</p>
+                    </div>
+                </div>
+
+                <p>
+                    ويمثل TikTok فرصة جيدة لبناء قناة وصول إضافية، خصوصًا أن طبيعة المنتج تسمح بإنتاج محتوى بصري وتعليمي قابل للانتشار.
+                </p>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-3">أمثلة على المحتوى المقترح:</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• كيف تميز العسل الأصلي؟</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• الفرق بين عسل السدر والطلح والسمر.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• من داخل المنحل.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• كيف يتم فرز العسل؟</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• ماذا يحدث داخل المختبر؟</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• أخطاء شائعة عند شراء العسل.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• أسئلة العملاء وإجابات المختصين.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• قصص وتجارب العملاء.</div>
+                        <div class="bg-slate-900 p-2.5 rounded border border-slate-800">• مقارنة المنتجات حسب الاحتياج.</div>
+                    </div>
+                </div>
+
+                <div class="mt-6 border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                    <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                        <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - Social Blade TikTok Performance</span>
+                        <a href="https://i.ibb.co/Sw8d5FGv/d8821369-f888-4720-b406-1205ccaabbed.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                    </div>
+                    <div class="p-2 bg-slate-950/60">
+                        <a href="https://i.ibb.co/Sw8d5FGv/d8821369-f888-4720-b406-1205ccaabbed.png" target="_blank" rel="noopener noreferrer">
+                            <img src="https://i.ibb.co/Sw8d5FGv/d8821369-f888-4720-b406-1205ccaabbed.png" alt="Social Blade TikTok Performance" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">الرابع عشر: تحليل الزيارات</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    تُظهر بيانات Similarweb التقديرية انخفاضًا حادًا في حجم الزيارات خلال الفترة التي تم تحليلها.
+                </p>
+                <p class="font-semibold text-white">كما تظهر البيانات:</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+                    <div class="card-inner p-4 rounded-xl border border-slate-700">
+                        <p class="text-xs text-slate-400 mb-1">Bounce Rate تقديري</p>
+                        <p class="text-2xl font-black text-blue-400">36.7%</p>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border border-slate-700">
+                        <p class="text-xs text-slate-400 mb-1">Pages per Visit</p>
+                        <p class="text-2xl font-black text-blue-400">2.89</p>
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border border-slate-700">
+                        <p class="text-xs text-slate-400 mb-1">متوسط مدة الزيارة</p>
+                        <p class="text-2xl font-black text-blue-400">1:43 دقيقة</p>
+                    </div>
+                </div>
+
+                <p>
+                    وهذه المؤشرات تشير إلى أن هناك مستوى تفاعل مقبول نسبيًا لدى جزء من المستخدمين الذين يصلون إلى الموقع، إلا أن حجم الوصول نفسه يحتاج إلى التحقق والتحسين.
+                </p>
+
+                <div class="p-3 bg-slate-900 rounded-lg border-r-4 border-amber-500 text-xs text-slate-400">
+                    <strong>ملاحظة:</strong> بيانات Similarweb تقديرية، ولذلك يوصى بمقارنتها ببيانات Google Analytics وGoogle Search Console وبيانات المتجر الداخلية قبل اعتمادها كأرقام أداء فعلية.
+                </div>
+
+                <div class="mt-6 border border-slate-700 bg-slate-900/90 rounded-xl overflow-hidden shadow-2xl">
+                    <div class="bg-slate-800/90 px-4 py-2 border-b border-slate-700 flex items-center justify-between">
+                        <span class="text-xs text-slate-300 font-semibold">إثبات التحليل - SimilarWeb Traffic & Engagement Overview</span>
+                        <a href="https://i.ibb.co/1Gz30RrK/Screenshot-2026-08-27-141051.png" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-400 hover:text-blue-300">عرض كامل ↗</a>
+                    </div>
+                    <div class="p-2 bg-slate-950/60">
+                        <a href="https://i.ibb.co/1Gz30RrK/Screenshot-2026-08-27-141051.png" target="_blank" rel="noopener noreferrer">
+                            <img src="https://i.ibb.co/1Gz30RrK/Screenshot-2026-08-27-141051.png" alt="SimilarWeb Traffic Overview" class="w-full h-auto rounded border border-slate-800 object-contain hover:opacity-95">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">الخامس عشر: تحليل المنافسة</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    تظهر المقارنة التنافسية أن بعض المنافسين يمتلكون حجمًا أكبر من الزيارات العضوية أو تغطية أوسع للكلمات المفتاحية.
+                </p>
+                <p>
+                    وهذا يشير إلى أن المنافسة في السوق لا تعتمد فقط على جودة المنتج، وإنما على:
+                </p>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• قوة الظهور العضوي.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• حجم المحتوى.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• جودة صفحات الفئات.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• قوة صفحات المنتجات.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• التغطية التجارية للكلمات.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• تجربة المستخدم.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• قوة العلامة التجارية.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• النشاط على التواصل.</div>
+                    <div class="card-inner p-2.5 rounded border border-slate-800">• بناء الروابط والعلاقات.</div>
+                </div>
+
+                <div class="bg-blue-950/80 p-5 rounded-xl border border-blue-600/50">
+                    <h3 class="font-bold text-blue-300 text-base mb-1">الفرصة:</h3>
+                    <p class="text-xs sm:text-sm text-slate-300">
+                        بدل الدخول في منافسة مباشرة على السعر فقط، يمكن لعسالون بناء ميزة تنافسية حول:
+                        <br>
+                        <span class="text-blue-200 font-bold text-center block mt-2 p-2 bg-slate-900 rounded border border-blue-500/30">
+                            الأصالة + الجودة + الثقة + الشفافية + الخبرة + تجربة العميل.
+                        </span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">السادس عشر: أهم الفجوات التي تم تحديدها</h2>
+            </div>
+            <div class="space-y-3 text-sm text-slate-300 leading-relaxed">
+                <p>بناءً على التحليل، يمكن تلخيص أهم فرص التحسين في:</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">1. فجوة البراند والأداء</strong>
+                        العلامة التجارية تمتلك أصولًا قوية، لكن الاستفادة الرقمية منها ما زالت أقل من الإمكانات.
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">2. ارتفاع الكلمات المعلوماتية</strong>
+                        مع انخفاض نسبي في الكلمات التجارية والتحويلية.
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">3. ضعف تحويل المحتوى</strong>
+                        الحاجة إلى ربط المحتوى بالفئات والمنتجات ومسار الشراء.
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">4. فرص تقنية</strong>
+                        تشمل Redirects وCanonicalization و404 وبنية العناوين والروابط الداخلية.
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">5. ضعف الأداء</strong>
+                        خصوصًا على الجوال، مع ارتفاع LCP وSpeed Index، وارتفاع TBT على سطح المكتب.
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">6. انخفاض التفاعل الاجتماعي</strong>
+                        خصوصًا مقارنة بحجم الجمهور الحالي على Instagram.
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">7. توحيد الرسائل التجارية</strong>
+                        خصوصًا ما يتعلق بالضمان والاسترجاع وبعض البيانات المستخدمة في المحتوى.
+                    </div>
+                    <div class="card-inner p-4 rounded-xl border-t-2 border-red-500">
+                        <strong class="text-red-400 block mb-1">8. استراتيجية Retention</strong>
+                        لتحويل العملاء الحاليين إلى عملاء متكررين وزيادة قيمة العميل على المدى الطويل.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">السابع عشر: الرؤية الاستراتيجية المقترحة</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    تقترح مجموعة كاف لتطوير الأعمال الانتقال من نموذج يعتمد على إدارة قنوات التسويق بصورة منفصلة إلى نموذج متكامل للنمو الرقمي.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="card-inner p-5 rounded-xl border border-blue-500/40">
+                        <h3 class="font-bold text-blue-400 text-base mb-2">المحور الأول: زيادة الظهور</h3>
+                        <p class="text-xs text-slate-400 mb-3">Technical SEO + Commercial SEO + Content Strategy + Digital PR</p>
+                        <p class="text-xs text-slate-300"><strong>الهدف:</strong> زيادة الظهور أمام الجمهور الأكثر ارتباطًا بالمنتجات والنية الشرائية.</p>
+                    </div>
+
+                    <div class="card-inner p-5 rounded-xl border border-blue-500/40">
+                        <h3 class="font-bold text-blue-400 text-base mb-2">المحور الثاني: زيادة التحويل</h3>
+                        <p class="text-xs text-slate-400 mb-3">CRO + Product Optimization + Landing Pages + Trust Signals</p>
+                        <p class="text-xs text-slate-300"><strong>الهدف:</strong> تحويل الزيارات الحالية والمستقبلية إلى عمليات شراء بمعدل أعلى.</p>
+                    </div>
+
+                    <div class="card-inner p-5 rounded-xl border border-blue-500/40">
+                        <h3 class="font-bold text-blue-400 text-base mb-2">المحور الثالث: تنشيط الطلب</h3>
+                        <p class="text-xs text-slate-400 mb-3">Paid Media + Social Media + Remarketing</p>
+                        <p class="text-xs text-slate-300"><strong>الهدف:</strong> استقطاب عملاء جدد وإعادة استهداف المستخدمين الذين أبدوا اهتمامًا بالمنتجات.</p>
+                    </div>
+
+                    <div class="card-inner p-5 rounded-xl border border-blue-500/40">
+                        <h3 class="font-bold text-blue-400 text-base mb-2">المحور الرابع: زيادة قيمة العميل</h3>
+                        <p class="text-xs text-slate-400 mb-3">CRM + WhatsApp Automation + Retention + Cross-Selling</p>
+                        <p class="text-xs text-slate-300"><strong>الهدف:</strong> رفع معدل تكرار الشراء، وزيادة متوسط قيمة العميل، وتحويل العملاء الحاليين إلى مصدر مستمر للإيرادات.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">الثامن عشر: خارطة الطريق المقترحة</h2>
+            </div>
+            <div class="space-y-6 text-sm text-slate-300 leading-relaxed">
+
+                <div class="card-inner p-5 rounded-xl border-r-4 border-blue-500">
+                    <h3 class="font-bold text-blue-400 text-lg mb-3">المرحلة الأولى: التأسيس والتحسين</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                        <div>
+                            <strong class="text-white block mb-1">Technical SEO:</strong>
+                            معالجة المشكلات التقنية ذات الأولوية، تحسين الفهرسة والزحف، مراجعة Canonicals، تنظيف Redirects، تحسين Internal Linking، مراجعة بنية العناوين.
+                        </div>
+                        <div>
+                            <strong class="text-white block mb-1">Performance:</strong>
+                            تحسين سرعة الجوال، تقليل JavaScript، تحسين الصور والموارد، تحسين Core Web Vitals.
+                        </div>
+                        <div>
+                            <strong class="text-white block mb-1">Content:</strong>
+                            مراجعة المحتوى الحالي، تحديد المحتوى القابل للتطوير، دمج المحتوى المتشابه، مراجعة المحتوى الصحي.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-inner p-5 rounded-xl border-r-4 border-cyan-500">
+                    <h3 class="font-bold text-cyan-400 text-lg mb-3">المرحلة الثانية: النمو العضوي</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                        <div>
+                            <strong class="text-white block mb-1">SEO:</strong>
+                            بناء Keyword Map، استهداف Commercial Keywords، استهداف Transactional Keywords، تطوير صفحات الفئات، تطوير صفحات المنتجات، بناء Topic Clusters، تحسين CTR، تعزيز Internal Linking.
+                        </div>
+                        <div>
+                            <strong class="text-white block mb-1">Content:</strong>
+                            إنتاج محتوى يخدم مراحل رحلة العميل:
+                            <div class="bg-slate-900 p-2 rounded text-center mt-2 font-semibold text-cyan-300">
+                                Awareness → Consideration → Purchase
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-inner p-5 rounded-xl border-r-4 border-emerald-500">
+                    <h3 class="font-bold text-emerald-400 text-lg mb-3">المرحلة الثالثة: رفع التحويل</h3>
+                    <p class="text-xs text-slate-300 mb-2">
+                        <strong>CRO:</strong> تحسين صفحات المنتجات، تحسين Call To Action، تعزيز عناصر الثقة، تطوير FAQ، تحسين تجربة الجوال، تحسين مسار الدفع، اختبار العروض والرسائل.
+                    </p>
+                    <div class="p-3 bg-emerald-950/60 rounded border border-emerald-600/30 text-xs text-emerald-200 font-semibold">
+                        الهدف: زيادة الإيرادات من الزيارات الحالية قبل الاعتماد على زيادة حجم الزيارات فقط.
+                    </div>
+                </div>
+
+                <div class="card-inner p-5 rounded-xl border-r-4 border-indigo-500">
+                    <h3 class="font-bold text-indigo-400 text-lg mb-3">المرحلة الرابعة: التوسع وبناء الولاء</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                        <div>
+                            <strong class="text-white block mb-1">Social Media:</strong>
+                            إعادة بناء استراتيجية Instagram وTikTok.
+                        </div>
+                        <div>
+                            <strong class="text-white block mb-1">Paid Media:</strong>
+                            إنشاء Funnel متكامل:
+                            <span class="text-indigo-300 font-bold block mt-1">Awareness → Consideration → Conversion → Retargeting</span>
+                        </div>
+                        <div>
+                            <strong class="text-white block mb-1">CRM:</strong>
+                            بناء منظومة لإعادة تنشيط العملاء الحاليين وتشجيع: إعادة الشراء، Cross-Selling، Upselling، العروض الشخصية، برامج الولاء، الإحالات.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">التاسع عشر: مؤشرات الأداء المقترحة KPIs</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>
+                    لن يتم تقييم نجاح المشروع من خلال عدد الزيارات فقط، وإنما من خلال مجموعة من المؤشرات المرتبطة بالنمو والإيرادات.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+                    <div class="card-inner p-4 rounded-xl border border-slate-700">
+                        <strong class="text-blue-400 block text-sm mb-2">SEO KPIs</strong>
+                        <ul class="space-y-1 text-slate-300">
+                            <li>• نمو الزيارات العضوية.</li>
+                            <li>• نمو الكلمات التجارية.</li>
+                            <li>• نمو الكلمات التحويلية.</li>
+                            <li>• زيادة الكلمات في Top 10.</li>
+                            <li>• زيادة الكلمات في Top 3.</li>
+                            <li>• تحسين CTR.</li>
+                            <li>• نمو الزيارات غير البراند.</li>
+                            <li>• زيارات المنتجات والفئات.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-inner p-4 rounded-xl border border-slate-700">
+                        <strong class="text-cyan-400 block text-sm mb-2">CRO KPIs</strong>
+                        <ul class="space-y-1 text-slate-300">
+                            <li>• معدل التحويل.</li>
+                            <li>• Add to Cart Rate.</li>
+                            <li>• Checkout Initiation.</li>
+                            <li>• نسبة إتمام الطلب.</li>
+                            <li>• إيرادات Organic Traffic.</li>
+                            <li>• Revenue per Session.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-inner p-4 rounded-xl border border-slate-700">
+                        <strong class="text-pink-400 block text-sm mb-2">Social Media KPIs</strong>
+                        <ul class="space-y-1 text-slate-300">
+                            <li>• Engagement Rate.</li>
+                            <li>• Video Views.</li>
+                            <li>• Saves.</li>
+                            <li>• Shares.</li>
+                            <li>• Profile Visits.</li>
+                            <li>• Website Clicks.</li>
+                            <li>• عملاء القنوات الاجتماعية.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-inner p-4 rounded-xl border border-slate-700">
+                        <strong class="text-emerald-400 block text-sm mb-2">Paid Media KPIs</strong>
+                        <ul class="space-y-1 text-slate-300">
+                            <li>• ROAS.</li>
+                            <li>• CAC.</li>
+                            <li>• Conversion Rate.</li>
+                            <li>• AOV.</li>
+                            <li>• تكلفة اكتساب العميل.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-inner p-4 rounded-xl border border-slate-700 col-span-1 sm:col-span-2 lg:col-span-1">
+                        <strong class="text-indigo-400 block text-sm mb-2">Retention KPIs</strong>
+                        <ul class="space-y-1 text-slate-300">
+                            <li>• Repeat Purchase Rate.</li>
+                            <li>• Customer Lifetime Value.</li>
+                            <li>• نسبة إعادة الشراء.</li>
+                            <li>• متوسط قيمة العميل.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">العشرون: الأولويات التنفيذية</h2>
+            </div>
+            <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>بناءً على التحليل، تقترح مجموعة كاف ترتيب الأولويات بالشكل التالي:</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card-inner p-5 rounded-xl border-t-4 border-red-500">
+                        <span class="bg-red-600 text-white font-bold text-xs px-3 py-1 rounded-full mb-3 inline-block">أولوية قصوى</span>
+                        <ul class="space-y-2 text-xs text-slate-300 font-medium">
+                            <li>• معالجة المشكلات التقنية الأساسية.</li>
+                            <li>• تحسين سرعة وأداء الموقع.</li>
+                            <li>• مراجعة بنية صفحات المنتجات والفئات.</li>
+                            <li>• توحيد الرسائل التجارية المتعلقة بالضمان والاسترجاع.</li>
+                            <li>• مراجعة المحتوى الصحي والحساس.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-inner p-5 rounded-xl border-t-4 border-amber-500">
+                        <span class="bg-amber-600 text-white font-bold text-xs px-3 py-1 rounded-full mb-3 inline-block">أولوية عالية</span>
+                        <ul class="space-y-2 text-xs text-slate-300 font-medium">
+                            <li>• بناء استراتيجية Commercial & Transactional SEO.</li>
+                            <li>• تحسين Internal Linking.</li>
+                            <li>• تطوير صفحات المنتجات.</li>
+                            <li>• تطوير صفحات الفئات.</li>
+                            <li>• تحسين Conversion Rate.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-inner p-5 rounded-xl border-t-4 border-blue-500">
+                        <span class="bg-blue-600 text-white font-bold text-xs px-3 py-1 rounded-full mb-3 inline-block">أولوية نمو</span>
+                        <ul class="space-y-2 text-xs text-slate-300 font-medium">
+                            <li>• إعادة هيكلة المحتوى.</li>
+                            <li>• تطوير Instagram.</li>
+                            <li>• تطوير TikTok.</li>
+                            <li>• إطلاق استراتيجية Paid Media متكاملة.</li>
+                            <li>• بناء منظومة Retention وCRM.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-2xl p-6 sm:p-8 shadow-xl">
+            <div class="border-r-4 border-blue-500 pr-4 mb-6">
+                <h2 class="text-2xl font-bold text-white">الحادي والعشرون: الخلاصة الاستراتيجية</h2>
+            </div>
+            <div class="space-y-4 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <p>
+                    تمتلك عسالون أساسًا قويًا للنمو، ولا تتمثل التحديات الحالية في ضعف المنتج أو غياب عناصر الثقة، وإنما في الحاجة إلى تحويل هذه الأصول إلى منظومة رقمية أكثر كفاءة وقابلية للقياس والنمو.
+                </p>
+                <p>
+                    وتشير نتائج التحليل إلى أن أكبر فرصة تتمثل في الانتقال من التركيز على جذب الزيارات فقط إلى بناء منظومة تحقق:
+                </p>
+
+                <div class="bg-blue-950/80 p-4 rounded-xl border border-blue-600/50 text-center font-bold text-blue-200">
+                    Visibility + Intent + Trust + Conversion + Retention
+                    <div class="text-xs text-blue-300 mt-2 font-normal">
+                        أي: ظهور أقوى ← جمهور أكثر جودة ← ثقة أعلى ← معدل تحويل أفضل ← عملاء أكثر ← تكرار شراء أعلى.
+                    </div>
+                </div>
+
+                <p>
+                    وترى مجموعة كاف لتطوير الأعمال أن المرحلة القادمة ينبغي ألا تركز على تحسين قناة واحدة بمعزل عن الأخرى، بل على بناء منظومة نمو متكاملة تربط بين:
+                </p>
+
+                <div class="bg-slate-900 p-4 rounded-xl border border-slate-700 text-center font-bold text-blue-400 text-xs sm:text-sm">
+                    SEO + Content + Website + CRO + Social Media + Paid Media + CRM
+                </div>
+
+                <p class="text-center text-sm font-semibold text-white">
+                    بحيث تعمل جميع القنوات لخدمة هدف واحد:
+                    <br>
+                    <span class="text-blue-400 text-base sm:text-lg font-bold">تحويل الحضور الرقمي لعسالون إلى محرك مستدام للنمو والإيرادات.</span>
+                </p>
+
+                <div class="pt-6 border-t border-slate-800 text-center">
+                    <a href="https://kaafmarketing.sa/" target="_blank" rel="noopener noreferrer" class="hover:underline inline-block">
+                        <p class="font-bold text-blue-400 text-lg">مجموعة كاف لتطوير الأعمال</p>
+                    </a>
+                    <p class="text-xs text-slate-400">Business Development | Digital Growth | Strategic Solutions</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-12 text-center text-slate-500 text-xs py-6 border-t border-slate-800">
+        <a href="https://kaafmarketing.sa/" target="_blank" rel="noopener noreferrer" class="hover:underline font-bold text-slate-400 block mb-1">
+            مجموعة كاف لتطوير الأعمال © 2026
+        </a>
+        <p>جميع الحقوق محفوظة - التشخيص الاستراتيجي والتحليل الرقمي لمتجر عسالون</p>
+    </footer>
+
+</body>
+</html>
